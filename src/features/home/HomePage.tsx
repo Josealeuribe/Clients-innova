@@ -35,28 +35,30 @@ import { VENUES, comoLlegarUrl } from '@/shared/data/locations'
 import avenida5Video from '@/shared/assets/videos/gran-casino-avenida-5.mp4'
 import venturaVideo from '@/shared/assets/videos/gran-casino-ventura.mp4'
 import avenida0Video from '@/shared/assets/videos/gran-casino-avenida-0.mp4'
-import ruletaImg from '@/shared/assets/images/ruleta-img-modal.avif'
-import bingoImg from '@/shared/assets/images/bingo-modal.avif'
-import cartasImg from '@/shared/assets/images/cartas-modal.avif'
-import tragamonedasImg from '@/shared/assets/images/tragamonedas-modal.avif'
-import ruletaDifumImg from '@/shared/assets/images/ruleta-difum.avif'
-import premiosDifumImg from '@/shared/assets/images/premios-difum.avif'
-import faqDifumImg from '@/shared/assets/images/signo-pregunta-difum.avif'
-import salaImg from '@/shared/assets/images/image.png'
-import salaImg2 from '@/shared/assets/images/image-copy.png'
-import imageCarrousel2 from '@/shared/assets/images/imagen-carroussel-2.avif'
-import imagenCucuta from '@/shared/assets/images/imagen-casino-cucuta-1.jpg'
-import imagenCucuta2 from '@/shared/assets/images/imagen-casino-cucuta-2.jpg'
-import imagenCucuta3 from '@/shared/assets/images/imagen-casino-cucuta-3.jpg'
-import imagenCucuta4 from '@/shared/assets/images/imagen-casino-cucuta-4.jpg'
-import imagenCucuta5 from '@/shared/assets/images/imagen-casino-cucuta-5.jpg'
-import imagenCucuta6 from '@/shared/assets/images/gran-casino-cucuta-6.jpg'
+import ruletaImg from '@/shared/assets/images/img-casino/ruleta-img-modal.avif'
+import bingoImg from '@/shared/assets/images/img-casino/bingo-modal.avif'
+import cartasImg from '@/shared/assets/images/img-casino/cartas-modal.avif'
+import tragamonedasImg from '@/shared/assets/images/img-casino/tragamonedas-modal.avif'
+import ruletaDifumImg from '@/shared/assets/images/img-casino/ruleta-difum.avif'
+import premiosDifumImg from '@/shared/assets/images/img-casino/premios-difum.avif'
+import faqDifumImg from '@/shared/assets/images/eventos/signo-pregunta-difum.avif'
+import salaImg from '@/shared/assets/images/img-casino/image.png'
+import salaImg2 from '@/shared/assets/images/img-casino/image-copy.png'
+import imageCarrousel2 from '@/shared/assets/images/img-casino/imagen-carroussel-2.avif'
+import imagenCucuta from '@/shared/assets/images/img-casino/imagen-casino-cucuta-1.jpg'
+import imagenCucuta2 from '@/shared/assets/images/img-casino/imagen-casino-cucuta-2.jpg'
+import imagenCucuta3 from '@/shared/assets/images/img-casino/imagen-casino-cucuta-3.jpg'
+import imagenCucuta4 from '@/shared/assets/images/img-casino/imagen-casino-cucuta-4.jpg'
+import imagenCucuta5 from '@/shared/assets/images/img-casino/imagen-casino-cucuta-5.jpg'
+import imagenCucuta6 from '@/shared/assets/images/img-casino/gran-casino-cucuta-6.jpg'
 // WebP de "img-ficahrdo (1).png" (780 KB -> ~60 KB). Regenerar si cambia.
-import fichardoCelebrando from '@/shared/assets/images/fichardo-celebrando.webp'
-import fichardoBono from '@/shared/assets/images/fichardo-bono.png'
+// Fichardo navideño (diciembre). El de siempre: fichardo/fichardo-celebrando.webp
+import fichardoInicio from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-cucuta-img-inicio.webp'
+// Versión navideña (diciembre). La de siempre: fichardo/fichardo-bono.png
+import fichardoBono from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-bono-navidad.webp'
 // Fichardo con el letrero "próximamente" (Eventos Próximos). Recorte sin el
 // fondo negro de fichardo-proximamente.png, en webp para que pese ~70 KB.
-import fichardoProximamente from '@/shared/assets/images/fichardo-proximamente.webp'
+import fichardoProximamente from '@/shared/assets/images/fichardo/fichardo-proximamente.webp'
 import { MarqueeBanner } from '@/features/banner/MarqueeBanner'
 
 interface Props {
@@ -222,7 +224,7 @@ export default function HomePage({ navigate }: Props) {
               </div>
             </div>
 
-            {/* Fichardo celebrando, sobre una ficha dorada que gira despacio. */}
+            {/* Fichardo navideño, sobre una ficha dorada que gira despacio. */}
             <div className="relative mx-auto flex aspect-square w-full max-w-[280px] items-center justify-center sm:max-w-[380px] lg:max-w-[460px]">
               <div
                 aria-hidden="true"
@@ -234,7 +236,7 @@ export default function HomePage({ navigate }: Props) {
                 style={{ background: 'radial-gradient(circle, rgba(240,200,71,0.28), rgba(181,32,32,0.12) 55%, transparent 72%)' }}
               />
               <img
-                src={fichardoCelebrando}
+                src={fichardoInicio}
                 alt="Fichardo, la mascota de Gran Casino Cúcuta"
                 decoding="async"
                 className="fichardo-flota relative w-[88%] select-none drop-shadow-[0_24px_40px_rgba(0,0,0,0.6)]"

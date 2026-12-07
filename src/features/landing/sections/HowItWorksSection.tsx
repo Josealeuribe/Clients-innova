@@ -1,6 +1,7 @@
 import type { LucideIcon } from 'lucide-react'
 import { ChevronRight, Disc3, Gift, IdCard, ShieldCheck, Ticket, UserPlus } from 'lucide-react'
-import fichardoSenalando from '@/shared/assets/images/fichado-señalando.png'
+// Versión navideña (diciembre). La de siempre: fichardo/fichado-señalando.png
+import fichardoSenalando from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-senalando-navidad.webp'
 import SectionHeader from '../components/SectionHeader'
 import { LandingStep } from '../services/landing.service'
 

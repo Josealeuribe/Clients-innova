@@ -11,7 +11,8 @@ import SlotMachine3D from './SlotMachine3D'
 import { getSuitStyle } from '../utils/landingVisuals'
 // Recorte al contorno de fichado-señalando.png: sin el margen transparente del
 // original, el ancho del <img> es el ancho real de Fichardo.
-import fichardoSenalando from '@/shared/assets/images/fichardo-senalando-recorte.webp'
+// Versión navideña (diciembre). La de siempre: fichardo/fichardo-senalando-recorte.webp
+import fichardoSenalando from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-senalando-navidad.webp'
 
 const SUITS = [Spade, Heart, Diamond, Club]
 

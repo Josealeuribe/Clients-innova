@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { CalendarDays, Coins, Crown, IdCard, MapPin, Ticket, Timer, Trophy } from 'lucide-react'
-import fichardoBilletes from '@/shared/assets/images/fichardo-billetes.png'
+import fichardoBilletes from '@/shared/assets/images/fichardo/fichardo-billetes.png'
 import type { VigenciaPremio } from '@/shared/api/types'
 import { formatVigencia } from '@/shared/utils/vigencia'
 import type { LandingPrize } from '../services/landing.service'

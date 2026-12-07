@@ -1,5 +1,5 @@
 import { CalendarDays, CircleAlert, Clock, Crown, Timer } from 'lucide-react'
-import fichardoBilletes from '@/shared/assets/images/fichardo-billetes.png'
+import fichardoBilletes from '@/shared/assets/images/fichardo/fichardo-billetes.png'
 import type { VigenciaPremio, VigenciasResponse } from '@/shared/api/types'
 import { PRIZES } from '@/shared/data/prizes'
 import { colorVigencia, formatVigencia, formatVigenciaCorta, textoRestante } from '@/shared/utils/vigencia'

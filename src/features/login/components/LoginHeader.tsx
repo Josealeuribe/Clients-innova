@@ -1,5 +1,5 @@
 import { CircleCheck, KeyRound, Mail, ShieldCheck } from 'lucide-react'
-import logoImg from '@/shared/assets/images/LOGO-CASINO.png'
+import logoImg from '@/shared/assets/images/logo/logo-cucuta-navidad.webp' // navideño (diciembre); el de siempre: logo/LOGO-CASINO.png
 import type { LoginStep } from '../login.types'
 
 interface Props {

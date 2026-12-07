@@ -1,7 +1,8 @@
 import type { Page } from '@/shared/types/navigation'
 import type { LucideIcon } from 'lucide-react'
 import { Ban, Clock, Disc3, Gift, IdCard, ListChecks, MapPin, RotateCcw, ShieldCheck, Ticket, UserPlus, Workflow } from 'lucide-react'
-import fichardoSenalando from '@/shared/assets/images/fichado-señalando.png'
+// Versión navideña (diciembre). La de siempre: fichardo/fichado-señalando.png
+import fichardoSenalando from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-senalando-navidad.webp'
 import BackButton from '@/shared/components/BackButton'
 import InfoPageShell, { Panel } from '@/shared/components/info/InfoPageShell'
 import PageHero from '@/shared/components/info/PageHero'

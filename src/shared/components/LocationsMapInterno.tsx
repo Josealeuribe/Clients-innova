@@ -6,7 +6,8 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { MapContainer, Marker, Popup, TileLayer, useMap } from 'react-leaflet'
 import { comoLlegarUrl, VENUES } from '@/shared/data/locations'
-import fichardoPin from '@/shared/assets/images/fichardo-ubicacion-pin.webp'
+// Versión navideña (diciembre). La de siempre: fichardo/fichardo-ubicacion-pin.webp
+import fichardoPin from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-ubicacion-pin-navidad.webp'
 
 // Un marcador por sede, no uno por ciudad. Las 3 están en Cúcuta y antes
 // aparecían agrupadas bajo un solo pin, así que el mapa no servía para saber

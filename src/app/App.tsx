@@ -17,7 +17,7 @@ import Navbar from '@/shared/components/Navbar'
 import { NavigationProvider, useNavigation } from '@/shared/context/NavigationContext'
 import { RegistrationDraftProvider } from '@/shared/context/RegistrationDraftContext'
 import { PremioPendienteProvider } from '@/shared/context/PremioPendienteContext'
-import bgImg from '@/shared/assets/images/image-copy.png'
+import bgImg from '@/shared/assets/images/img-casino/image-copy.png'
 
 import type { Page, AppState } from '@/shared/types/navigation'
 

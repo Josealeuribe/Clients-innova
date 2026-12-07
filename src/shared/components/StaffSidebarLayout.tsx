@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { useAuth } from '@/shared/context/AuthContext'
 import { useNavigation } from '@/shared/context/NavigationContext'
-import logoImg from '@/shared/assets/images/LOGO-CASINO.png'
+import logoImg from '@/shared/assets/images/logo/logo-cucuta-navidad.webp' // navideño (diciembre); el de siempre: logo/LOGO-CASINO.png
 import { Home, LogOut, type LucideIcon } from 'lucide-react'
 
 export interface StaffNavItem {

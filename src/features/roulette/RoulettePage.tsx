@@ -25,7 +25,8 @@ import { VigenciaResumen } from '@/shared/components/VigenciaPromocion'
 import VigenciaBoletos from './components/VigenciaBoletos'
 import { formatVigencia } from '@/shared/utils/vigencia'
 import { usePremioPendiente } from '@/shared/context/PremioPendienteContext'
-import fichardoBono from '@/shared/assets/images/fichardo-bono.png'
+// Versión navideña (diciembre). La de siempre: fichardo/fichardo-bono.png
+import fichardoBono from '@/shared/assets/images/fichardo-navidad-cucuta/fichardo-bono-navidad.webp'
 
 interface Props {
   navigate: (page: Page) => void

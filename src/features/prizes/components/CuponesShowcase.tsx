@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { LucideIcon } from 'lucide-react'
 import { Coins, CupSoda, Expand, GlassWater, LayoutGrid, Sandwich, Ticket, Users } from 'lucide-react'
-import cupones from '@/shared/assets/images/cupones-cucuta-redimir.webp'
+import cupones from '@/shared/assets/images/eventos/cupones-cucuta-redimir.webp'
 import { VisorCupones } from '@/features/landing/components/CuponesCard'
 
 // Los cupones del afiche, en texto: el afiche es una imagen y no se puede leer

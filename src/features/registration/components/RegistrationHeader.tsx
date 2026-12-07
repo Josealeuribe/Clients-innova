@@ -1,4 +1,4 @@
-import logoImg from '@/shared/assets/images/LOGO-CASINO.png'
+import logoImg from '@/shared/assets/images/logo/logo-cucuta-navidad.webp' // navideño (diciembre); el de siempre: logo/LOGO-CASINO.png
 import type { RegistrationStep } from '../registration.types'
 
 interface Props {

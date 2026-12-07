@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Expand, Ticket, X } from 'lucide-react'
 // WebP generado desde cupones-cucuta-redimir.png (2,5 MB -> ~380 KB, misma
 // resolucion). Si se reemplaza el afiche, regenerar tambien este archivo.
-import cupones from '@/shared/assets/images/cupones-cucuta-redimir.webp'
+import cupones from '@/shared/assets/images/eventos/cupones-cucuta-redimir.webp'
 import { useBloquearScroll } from '@/shared/hooks/useBloquearScroll'
 
 // Tarjeta de "cliente frecuente" junto al premio mayor. El afiche va de fondo,

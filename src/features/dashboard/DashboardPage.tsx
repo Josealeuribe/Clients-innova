@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { Page } from '@/shared/types/navigation'
 import { useAuth } from '@/shared/context/AuthContext'
 import BackButton from '@/shared/components/BackButton'
-import logoImg from '@/shared/assets/images/LOGO-CASINO.png'
+import logoImg from '@/shared/assets/images/logo/logo-cucuta-navidad.webp' // navideño (diciembre); el de siempre: logo/LOGO-CASINO.png
 import { Home, Gift, Layers, Trophy, History, User, LogOut, ChevronRight, CircleCheck, MapPin, CalendarClock, type LucideIcon } from 'lucide-react'
 import { useVigencias } from '@/shared/hooks/useVigencias'
 import { RegistroVigencias, VigenciaResumen } from '@/shared/components/VigenciaPromocion'
